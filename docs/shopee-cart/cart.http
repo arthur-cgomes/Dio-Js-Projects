@@ -1,0 +1,59 @@
+@baseUrl = http://localhost:3000
+
+### Add Item to Cart
+# Adds a new item to the cart with name, unit price and quantity
+POST {{baseUrl}}/cart/items
+Content-Type: application/json
+
+{
+  "name": "MacBook Air M2",
+  "price": 9999,
+  "quantity": 1
+}
+
+###
+
+### Add Item to Cart (second example)
+POST {{baseUrl}}/cart/items
+Content-Type: application/json
+
+{
+  "name": "iPhone 13 Pro Max",
+  "price": 4999,
+  "quantity": 2
+}
+
+###
+
+### Update Item Quantity
+# Updates the quantity of an existing cart item by name
+PUT {{baseUrl}}/cart/items/MacBook%20Air%20M2
+Content-Type: application/json
+
+{
+  "quantity": 3
+}
+
+###
+
+### Get All Cart Items
+# Returns all items currently in the cart
+GET {{baseUrl}}/cart
+
+###
+
+### Get Cart Total
+# Calculates and returns the total price of all items in the cart
+GET {{baseUrl}}/cart/total
+
+###
+
+### Remove Item from Cart (by name)
+# Removes a cart item completely, regardless of quantity
+DELETE {{baseUrl}}/cart/items/MacBook%20Air%20M2
+
+###
+
+### Remove Item from Cart (decrement quantity)
+# Decrements quantity by 1; removes the item if quantity reaches zero
+DELETE {{baseUrl}}/cart/items/iPhone%2013%20Pro%20Max/quantity

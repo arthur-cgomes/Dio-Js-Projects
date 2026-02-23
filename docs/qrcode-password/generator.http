@@ -1,0 +1,38 @@
+@baseUrl = http://localhost:3000
+
+### Generate QR Code
+# Generates a QR Code from the given URL and returns it as terminal output or image
+POST {{baseUrl}}/qrcode
+Content-Type: application/json
+
+{
+  "url": "https://github.com",
+  "output": "terminal"
+}
+
+###
+
+### Generate Password
+# Generates a random password based on the provided character rules and length
+POST {{baseUrl}}/password
+Content-Type: application/json
+
+{
+  "uppercaseLetters": true,
+  "lowercaseLetters": true,
+  "numbers": true,
+  "specialCharacters": false,
+  "length": 12
+}
+
+###
+
+### Get Generated QR Code by ID
+# Retrieves a previously generated QR Code by its ID
+GET {{baseUrl}}/qrcode/{{qrcodeId}}
+
+###
+
+### Get Generated Password by ID
+# Retrieves a previously generated password by its ID
+GET {{baseUrl}}/password/{{passwordId}}

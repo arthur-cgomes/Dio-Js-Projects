@@ -1,0 +1,39 @@
+@baseUrl = http://localhost:3000
+
+### Start New Race
+# Starts a 5-round race between two characters with their attributes
+POST {{baseUrl}}/race
+Content-Type: application/json
+
+{
+  "player1": {
+    "name": "Mario",
+    "speed": 4,
+    "maneuverability": 3,
+    "power": 3
+  },
+  "player2": {
+    "name": "Luigi",
+    "speed": 3,
+    "maneuverability": 4,
+    "power": 4
+  }
+}
+
+###
+
+### Get Race by ID
+# Retrieves the current state or final result of a specific race
+GET {{baseUrl}}/race/{{raceId}}
+
+###
+
+### List Available Characters
+# Returns all playable characters with their stats
+GET {{baseUrl}}/race/characters
+
+###
+
+### Delete Race Record
+# Removes a finished race record by ID
+DELETE {{baseUrl}}/race/{{raceId}}

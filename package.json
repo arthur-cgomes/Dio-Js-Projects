@@ -1,0 +1,24 @@
+{
+  "name": "dio-js-projects",
+  "version": "1.0.0",
+  "description": "Monorepo com projetos JavaScript do bootcamp DIO",
+  "private": true,
+  "workspaces": [
+    "modules/*"
+  ],
+  "scripts": {
+    "start:mario": "npm -w @dio-js/mario-kart run start",
+    "start:qrcode": "npm -w @dio-js/qrcode-password run start",
+    "start:cart": "npm -w @dio-js/shopee-cart run start",
+    "lint": "eslint modules/",
+    "lint:fix": "eslint modules/ --fix"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.0.2",
+    "globals": "^17.3.0"
+  }
+}

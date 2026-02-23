@@ -1,0 +1,14 @@
+{
+  "name": "@dio-js/shopee-cart",
+  "version": "1.0.0",
+  "description": "Simulador de carrinho de compras estilo Shopee",
+  "main": "src/index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
